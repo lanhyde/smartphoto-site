@@ -1,0 +1,6 @@
+# GitHub Pages（Jekyll）设置。发布地址：https://lanhyde.github.io/smartphoto-site/
+title: SmartPhoto
+description: A photo library for Windows that keeps everything on your PC.
+theme: jekyll-theme-primer
+# 支持邮箱：建好专用邮箱以后只改这一处，所有页面都会更新
+support_email: "SUPPORT_EMAIL_TBD"
