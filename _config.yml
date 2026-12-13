@@ -4,3 +4,10 @@ description: A photo library for Windows that keeps everything on your PC.
 theme: jekyll-theme-primer
 # 支持邮箱：建好专用邮箱以后只改这一处，所有页面都会更新
 support_email: "lanhaide@proton.me"
+# 下载页（download/*.md）用的：发布新版本的 MSI 时改这几项（SmartPhoto 仓库 docs/design/release.md 第 3c 步）
+# version 留空时下载页显示「尚未发布」
+msi_version: ""
+msi_sha256: ""
+msi_size_mb: ""
+# 上架以后填 Microsoft Store 的页面地址；留空时不显示
+store_url: ""
