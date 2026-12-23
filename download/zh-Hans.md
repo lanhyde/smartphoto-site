@@ -11,7 +11,7 @@ lang: zh-Hans
 ## 安装包（MSI）
 
 {% if site.msi_version != "" %}
-**[下载 SmartPhoto {{ site.msi_version }}](https://github.com/lanhyde/smartphoto-site/releases/download/v{{ site.msi_version }}/SmartPhoto-{{ site.msi_version }}.msi)**（{{ site.msi_size_mb }} MB）
+**[下载 SmartPhoto {{ site.msi_version }}](https://github.com/{{ site.source_repo }}/releases/download/v{{ site.msi_version }}/SmartPhoto-{{ site.msi_version }}.msi)**（{{ site.msi_size_mb }} MB）
 
 SHA-256：`{{ site.msi_sha256 }}`
 {% else %}
@@ -38,4 +38,4 @@ SHA-256：`{{ site.msi_sha256 }}`
 
 ---
 
-[隐私政策]({{ site.baseurl }}/privacy/zh-Hans.html) · [支持]({{ site.baseurl }}/support/zh-Hans.html)
+[隐私政策]({{ site.baseurl }}/privacy/zh-Hans.html) · [支持]({{ site.baseurl }}/support/zh-Hans.html) · [源代码（GPL-3.0）](https://github.com/{{ site.source_repo }})

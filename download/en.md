@@ -11,7 +11,7 @@ lang: en
 ## Installer (MSI)
 
 {% if site.msi_version != "" %}
-**[Download SmartPhoto {{ site.msi_version }}](https://github.com/lanhyde/smartphoto-site/releases/download/v{{ site.msi_version }}/SmartPhoto-{{ site.msi_version }}.msi)** ({{ site.msi_size_mb }} MB)
+**[Download SmartPhoto {{ site.msi_version }}](https://github.com/{{ site.source_repo }}/releases/download/v{{ site.msi_version }}/SmartPhoto-{{ site.msi_version }}.msi)** ({{ site.msi_size_mb }} MB)
 
 SHA-256: `{{ site.msi_sha256 }}`
 {% else %}
@@ -38,4 +38,4 @@ Uninstall SmartPhoto in Windows "Settings › Apps › Installed apps". Your pho
 
 ---
 
-[Privacy policy]({{ site.baseurl }}/privacy/en.html) · [Support]({{ site.baseurl }}/support/en.html)
+[Privacy policy]({{ site.baseurl }}/privacy/en.html) · [Support]({{ site.baseurl }}/support/en.html) · [Source code (GPL-3.0)](https://github.com/{{ site.source_repo }})

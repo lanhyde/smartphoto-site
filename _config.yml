@@ -9,3 +9,5 @@ support_email: "lanhaide@proton.me"
 msi_version: ""
 msi_sha256: ""
 msi_size_mb: ""
+# 源代码仓库：下载链接（GitHub Releases）和「源代码」链接都用它
+source_repo: "lanhyde/smartphoto"

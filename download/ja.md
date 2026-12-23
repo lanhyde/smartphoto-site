@@ -11,7 +11,7 @@ lang: ja
 ## インストーラー（MSI）
 
 {% if site.msi_version != "" %}
-**[SmartPhoto {{ site.msi_version }} をダウンロード](https://github.com/lanhyde/smartphoto-site/releases/download/v{{ site.msi_version }}/SmartPhoto-{{ site.msi_version }}.msi)**（{{ site.msi_size_mb }} MB）
+**[SmartPhoto {{ site.msi_version }} をダウンロード](https://github.com/{{ site.source_repo }}/releases/download/v{{ site.msi_version }}/SmartPhoto-{{ site.msi_version }}.msi)**（{{ site.msi_size_mb }} MB）
 
 SHA-256：`{{ site.msi_sha256 }}`
 {% else %}
@@ -38,4 +38,4 @@ Windows の「設定 › アプリ › インストールされているアプ�
 
 ---
 
-[プライバシーポリシー]({{ site.baseurl }}/privacy/ja.html) · [サポート]({{ site.baseurl }}/support/ja.html)
+[プライバシーポリシー]({{ site.baseurl }}/privacy/ja.html) · [サポート]({{ site.baseurl }}/support/ja.html) · [ソースコード（GPL-3.0）](https://github.com/{{ site.source_repo }})
