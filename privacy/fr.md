@@ -8,7 +8,7 @@ lang: fr
 
 # Politique de confidentialité de SmartPhoto
 
-Date d’entrée en vigueur : 13 décembre 2026
+Date d’entrée en vigueur : 23 décembre 2026
 
 SmartPhoto est une application permettant d’organiser, d’afficher et de modifier des photos sous Windows. La présente politique explique comment SmartPhoto traite vos données. En cas de divergence entre les versions linguistiques, la version en chinois simplifié fait foi.
 
@@ -26,7 +26,7 @@ SmartPhoto stocke les données suivantes sur votre PC afin d’organiser et de r
 - Les résultats de reconnaissance : le texte figurant dans les photos, les résultats de l’analyse du contenu, les regroupements de visages et d’animaux, ainsi que les noms que vous avez attribués.
 - Vos actions : favoris, albums, historique des modifications, paramètres, etc.
 
-Ces données sont stockées dans le dossier de données de SmartPhoto (que vous pouvez ouvrir depuis « Paramètres › Diagnostics »). Elles ne sont pas écrites dans les fichiers photo et ne sont pas incluses lorsque vous exportez ou partagez des photos. Pour la version installée depuis le Microsoft Store, Windows supprime ce dossier lors de la désinstallation.
+Ces données sont stockées dans le dossier de données de SmartPhoto (que vous pouvez ouvrir depuis « Paramètres › Diagnostics »). Elles ne sont pas écrites dans les fichiers photo et ne sont pas incluses lorsque vous exportez ou partagez des photos.
 
 Les fichiers photo eux-mêmes restent dans les dossiers que vous avez choisis. SmartPhoto ne modifie les fichiers photo que lorsque vous effectuez une opération telle qu’une modification, une suppression ou un déplacement ; les photos supprimées sont d’abord déplacées dans « Supprimés récemment ».
 
@@ -55,10 +55,6 @@ Lors de la connexion aux services ci-dessus, ceux-ci voient votre adresse IP et 
 - Nous ne téléversons ni photos, ni données faciales, ni informations de localisation.
 - Nous ne collectons ni statistiques d’utilisation ni rapports de plantage. Le fichier crash.log généré en cas d’erreur est stocké uniquement sur votre PC ; nous ne le voyons que si vous nous l’envoyez vous-même.
 - Nous n’affichons pas de publicité et nous ne partageons ni ne vendons de données à des tiers.
-
-## Microsoft Store
-
-Lors de l’installation et de la mise à jour via le Microsoft Store, Microsoft traite les données associées (par exemple l’historique des téléchargements et des achats) conformément à sa propre déclaration de confidentialité. SmartPhoto ne peut pas accéder à ces données.
 
 ## Enfants
 

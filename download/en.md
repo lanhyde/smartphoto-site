@@ -8,12 +8,6 @@ lang: en
 
 # Download SmartPhoto
 
-{% if site.store_url != "" %}
-## Get it from the Microsoft Store (recommended)
-
-[Open in the Microsoft Store]({{ site.store_url }}). The Store version updates automatically.
-{% endif %}
-
 ## Installer (MSI)
 
 {% if site.msi_version != "" %}
@@ -41,10 +35,6 @@ The installer version doesn't update itself. In SmartPhoto, "Settings › About 
 ### Uninstall
 
 Uninstall SmartPhoto in Windows "Settings › Apps › Installed apps". Your photos are never deleted, and neither is your library data (favorites, albums, people's names and so on, stored in `%LOCALAPPDATA%\SmartPhoto`), so it's still there if you reinstall. To remove it completely, delete that folder after uninstalling.
-
-### Differences from the Microsoft Store version
-
-Both have the same features, but they keep separate data. To move from one to the other, use "Backup" and "Restore".
 
 ---
 

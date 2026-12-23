@@ -8,12 +8,6 @@ lang: zh-Hans
 
 # 下载 SmartPhoto
 
-{% if site.store_url != "" %}
-## 从 Microsoft Store 安装（推荐）
-
-[在 Microsoft Store 中打开]({{ site.store_url }})。从 Store 安装的版本会自动更新。
-{% endif %}
-
 ## 安装包（MSI）
 
 {% if site.msi_version != "" %}
@@ -41,10 +35,6 @@ SHA-256：`{{ site.msi_sha256 }}`
 ### 卸载
 
 在 Windows「设置 › 应用 › 已安装的应用」中卸载 SmartPhoto。卸载不会删除照片，也不会删除图库数据（收藏、相簿、人物的名字等，保存在 `%LOCALAPPDATA%\SmartPhoto`），重新安装后仍可使用。如需彻底删除，请在卸载后手动删除这个文件夹。
-
-### 与 Microsoft Store 版的区别
-
-两者功能相同，但数据互不相通。从一个版本换到另一个版本时，请使用「备份」和「恢复」。
 
 ---
 

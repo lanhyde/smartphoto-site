@@ -34,7 +34,7 @@ Your photos remain in the folders you choose. The index, recognition results, an
 
 **What should I know before uninstalling?**
 
-When you uninstall SmartPhoto installed from the Microsoft Store, Windows deletes its data folder (favorites, albums, people's names, edit history, and so on). Your photo files and the Private album folder are not deleted. If you want to keep this data, use "Backup" first.
+Uninstalling SmartPhoto does not delete your photos or your library data (favorites, albums, people's names, edit history, and so on, stored in `%LOCALAPPDATA%\SmartPhoto`), so it is all still there if you reinstall. To remove everything, delete this folder manually after uninstalling. When moving to a new PC, use "Backup" and "Restore".
 
 ## Reporting a problem
 

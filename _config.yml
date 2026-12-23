@@ -9,5 +9,3 @@ support_email: "lanhaide@proton.me"
 msi_version: ""
 msi_sha256: ""
 msi_size_mb: ""
-# 上架以后填 Microsoft Store 的页面地址；留空时不显示
-store_url: ""

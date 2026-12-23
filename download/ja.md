@@ -8,12 +8,6 @@ lang: ja
 
 # SmartPhoto のダウンロード
 
-{% if site.store_url != "" %}
-## Microsoft Store からインストール（おすすめ）
-
-[Microsoft Store で開く]({{ site.store_url }})。Store 版は自動的に更新されます。
-{% endif %}
-
 ## インストーラー（MSI）
 
 {% if site.msi_version != "" %}
@@ -41,10 +35,6 @@ SHA-256 の確認方法：PowerShell で `Get-FileHash SmartPhoto-*.msi` を実�
 ### アンインストール
 
 Windows の「設定 › アプリ › インストールされているアプリ」から SmartPhoto をアンインストールします。写真は削除されず、ライブラリのデータ（お気に入り、アルバム、人物の名前など。`%LOCALAPPDATA%\SmartPhoto` に保存）も残るため、再インストールすればそのまま使えます。完全に削除したい場合は、アンインストール後にこのフォルダーを手動で削除してください。
-
-### Microsoft Store 版との違い
-
-機能は同じですが、データはそれぞれ別です。一方からもう一方に移るときは「バックアップ」と「復元」を使ってください。
 
 ---
 

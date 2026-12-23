@@ -8,7 +8,7 @@ lang: vi
 
 # Chính sách quyền riêng tư của SmartPhoto
 
-Ngày có hiệu lực: 13 tháng 12 năm 2026
+Ngày có hiệu lực: 23 tháng 12 năm 2026
 
 SmartPhoto là ứng dụng sắp xếp, xem và chỉnh sửa ảnh trên Windows. Chính sách này giải thích cách SmartPhoto xử lý dữ liệu của bạn. Nếu có sự khác biệt giữa các phiên bản ngôn ngữ, phiên bản tiếng Trung giản thể sẽ được ưu tiên áp dụng.
 
@@ -26,7 +26,7 @@ SmartPhoto lưu các dữ liệu sau trên máy tính của bạn để sắp x�
 - Kết quả nhận dạng: văn bản trong ảnh, kết quả phân tích nội dung, các nhóm khuôn mặt và thú cưng, cùng với tên bạn đã đặt.
 - Thao tác của bạn: mục yêu thích, album, lịch sử chỉnh sửa, cài đặt, v.v.
 
-Các dữ liệu này được lưu trong thư mục dữ liệu của SmartPhoto (có thể mở tại “Cài đặt › Chẩn đoán”), không được ghi vào tệp ảnh và không được đưa kèm khi xuất hoặc chia sẻ ảnh. Đối với phiên bản cài đặt từ Microsoft Store, Windows sẽ xóa thư mục này khi gỡ cài đặt.
+Các dữ liệu này được lưu trong thư mục dữ liệu của SmartPhoto (có thể mở tại “Cài đặt › Chẩn đoán”), không được ghi vào tệp ảnh và không được đưa kèm khi xuất hoặc chia sẻ ảnh.
 
 Bản thân các tệp ảnh vẫn nằm trong các thư mục bạn đã chọn. SmartPhoto chỉ thay đổi tệp ảnh khi bạn thực hiện các thao tác như chỉnh sửa, xóa, di chuyển; ảnh bị xóa trước tiên sẽ được chuyển vào “Đã xóa gần đây”.
 
@@ -55,10 +55,6 @@ Khi kết nối với các dịch vụ trên, bên kia sẽ thấy địa chỉ 
 - Không tải lên ảnh, dữ liệu khuôn mặt hoặc thông tin vị trí.
 - Không thu thập số liệu thống kê sử dụng hoặc báo cáo sự cố. Tệp crash.log được tạo khi xảy ra lỗi chỉ được lưu trên máy tính của bạn; chúng tôi chỉ thấy tệp này khi chính bạn gửi cho chúng tôi.
 - Không hiển thị quảng cáo, không chia sẻ hoặc bán dữ liệu cho bên thứ ba.
-
-## Microsoft Store
-
-Khi cài đặt và cập nhật qua Microsoft Store, Microsoft xử lý dữ liệu liên quan (ví dụ lịch sử tải xuống và mua hàng) theo tuyên bố về quyền riêng tư của chính Microsoft; SmartPhoto không thể truy cập các dữ liệu này.
 
 ## Trẻ em
 

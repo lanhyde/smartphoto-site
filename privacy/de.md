@@ -8,7 +8,7 @@ lang: de
 
 # SmartPhoto-Datenschutzerklärung
 
-Gültig ab: 13. Dezember 2026
+Gültig ab: 23. Dezember 2026
 
 SmartPhoto ist eine App zum Organisieren, Anzeigen und Bearbeiten von Fotos unter Windows. Diese Erklärung beschreibt, wie SmartPhoto mit Ihren Daten umgeht. Bei Abweichungen zwischen den Sprachfassungen ist die vereinfacht-chinesische Fassung maßgeblich.
 
@@ -26,7 +26,7 @@ SmartPhoto speichert folgende Daten auf Ihrem PC, um Ihre Fotos zu organisieren 
 - Erkennungsergebnisse: Text in Fotos, Ergebnisse der Inhaltsanalyse, Gruppierungen von Gesichtern und Haustieren sowie die von Ihnen vergebenen Namen.
 - Ihre Aktionen: Favoriten, Alben, Bearbeitungsverlauf, Einstellungen usw.
 
-Diese Daten werden im Datenordner von SmartPhoto gespeichert (den Sie unter „Einstellungen › Diagnose“ öffnen können). Sie werden nicht in die Fotodateien geschrieben und beim Exportieren oder Teilen von Fotos nicht mitgegeben. Bei der aus dem Microsoft Store installierten Version löscht Windows diesen Ordner bei der Deinstallation.
+Diese Daten werden im Datenordner von SmartPhoto gespeichert (den Sie unter „Einstellungen › Diagnose“ öffnen können). Sie werden nicht in die Fotodateien geschrieben und beim Exportieren oder Teilen von Fotos nicht mitgegeben.
 
 Die Fotodateien selbst verbleiben in den von Ihnen gewählten Ordnern. SmartPhoto ändert Fotodateien nur, wenn Sie Vorgänge wie Bearbeiten, Löschen oder Verschieben ausführen; gelöschte Fotos werden zunächst nach „Zuletzt gelöscht“ verschoben.
 
@@ -55,10 +55,6 @@ Beim Verbinden mit den oben genannten Diensten sehen diese – wie bei jeder gew
 - Wir laden keine Fotos, Gesichtsdaten oder Standortinformationen hoch.
 - Wir erheben keine Nutzungsstatistiken oder Absturzberichte. Die bei einem Fehler erzeugte crash.log wird nur auf Ihrem PC gespeichert; wir sehen sie nur, wenn Sie sie uns selbst senden.
 - Wir zeigen keine Werbung an und geben keine Daten an Dritte weiter oder verkaufen sie.
-
-## Microsoft Store
-
-Bei Installation und Aktualisierung über den Microsoft Store verarbeitet Microsoft die zugehörigen Daten (z. B. Download- und Kaufverlauf) gemäß seiner eigenen Datenschutzerklärung. SmartPhoto hat keinen Zugriff auf diese Daten.
 
 ## Kinder
 

@@ -8,7 +8,7 @@ lang: en
 
 # SmartPhoto Privacy Policy
 
-Effective date: December 13, 2026
+Effective date: December 23, 2026
 
 SmartPhoto is an app for organizing, viewing, and editing photos on Windows. This policy explains how SmartPhoto handles your data. In the event of any discrepancy between language versions, the Simplified Chinese version prevails.
 
@@ -26,7 +26,7 @@ SmartPhoto stores the following data on your PC in order to organize and search 
 - Recognition results: text in photos, the results of content analysis, groupings of faces and pets, and the names you assign.
 - Your actions: favorites, albums, edit history, settings, and similar.
 
-This data is stored in SmartPhoto's data folder (which you can open from "Settings › Diagnostics"). It is not written into your photo files and is not included when you export or share photos. If you installed SmartPhoto from the Microsoft Store, Windows deletes this folder when the app is uninstalled.
+This data is stored in SmartPhoto's data folder (which you can open from "Settings › Diagnostics"). It is not written into your photo files and is not included when you export or share photos.
 
 The photo files themselves remain in the folders you choose. SmartPhoto changes photo files only when you edit, delete, move, or perform similar operations on them; deleted photos are first moved to "Recently deleted".
 
@@ -55,10 +55,6 @@ When SmartPhoto connects to the services above, they see your IP address and sim
 - We do not upload photos, face data, or location information.
 - We do not collect usage statistics or crash reports. The crash.log generated when an error occurs is stored only on your PC; we see it only if you send it to us yourself.
 - We do not show ads, and we do not share or sell data to third parties.
-
-## Microsoft Store
-
-When you install and update SmartPhoto through the Microsoft Store, Microsoft processes the related data (such as download and purchase records) in accordance with its own privacy statement. SmartPhoto cannot access this data.
 
 ## Children
 
