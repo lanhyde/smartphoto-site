@@ -28,6 +28,8 @@ SHA-256：`{{ site.msi_sha256 }}`
 
 SHA-256 の確認方法：PowerShell で `Get-FileHash SmartPhoto-*.msi` を実行し、結果が上の値と一致することを確かめます。
 
+コード署名：SmartPhoto は、[SignPath Foundation](https://signpath.org) がオープンソース プロジェクト向けに提供する無料のコード署名（署名サービスは [SignPath.io](https://about.signpath.io)）を申請しています。承認後は、インストーラーに署名が付きます。詳しくは[コード署名ポリシー（Code signing policy）]({{ site.baseurl }}/code-signing.html)をご覧ください。
+
 ### 更新
 
 インストーラー版は自動では更新されません。SmartPhoto の「設定 › このアプリについて」で「新しいバージョンを確認」を選ぶとこのページが開きます。新しいインストーラーをダウンロードしてそのまま実行してください。ライブラリのデータはそのまま残ります。

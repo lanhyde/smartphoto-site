@@ -28,6 +28,8 @@ SHA-256：`{{ site.msi_sha256 }}`
 
 核对 SHA-256：在 PowerShell 中运行 `Get-FileHash SmartPhoto-*.msi`，结果应与上面一致。
 
+代码签名：SmartPhoto 已申请由 [SignPath Foundation](https://signpath.org) 为开源项目提供的免费代码签名（签名服务由 [SignPath.io](https://about.signpath.io) 提供）。申请通过后，安装包将带有签名。详见[代码签名政策（Code signing policy）]({{ site.baseurl }}/code-signing.html)。
+
 ### 更新
 
 安装包版本不会自动更新。在 SmartPhoto「设置 › 关于」中点「检查新版本」会打开本页；下载新版本的安装包直接安装即可，图库数据保持不变。
