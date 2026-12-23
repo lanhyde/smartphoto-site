@@ -38,4 +38,4 @@ SHA-256：`{{ site.msi_sha256 }}`
 
 ---
 
-[隐私政策]({{ site.baseurl }}/privacy/zh-Hans.html) · [支持]({{ site.baseurl }}/support/zh-Hans.html) · [源代码（GPL-3.0）](https://github.com/{{ site.source_repo }})
+[隐私政策]({{ site.baseurl }}/privacy/zh-Hans.html) · [支持]({{ site.baseurl }}/support/zh-Hans.html) · [源代码（GPL-3.0）](https://github.com/{{ site.source_repo }}) · [代码签名政策（Code signing policy）]({{ site.baseurl }}/code-signing.html)

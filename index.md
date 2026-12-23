@@ -17,6 +17,10 @@ A photo library for Windows. Organizing, people recognition, search and memories
 
 [简体中文](privacy/zh-Hans.html) · [繁體中文](privacy/zh-Hant.html) · [日本語](privacy/ja.html) · [English](privacy/en.html) · [한국어](privacy/ko.html) · [Français](privacy/fr.html) · [Español](privacy/es.html) · [Italiano](privacy/it.html) · [Deutsch](privacy/de.html) · [Русский](privacy/ru.html) · [Tiếng Việt](privacy/vi.html)
 
+## Source code · 源代码 · ソースコード
+
+[github.com/{{ site.source_repo }}](https://github.com/{{ site.source_repo }}) (GPL-3.0) · [Code signing policy](code-signing.html)
+
 ## Support · 支持 · サポート
 
 [简体中文](support/zh-Hans.html) · [日本語](support/ja.html) · [English](support/en.html)

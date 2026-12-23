@@ -38,4 +38,4 @@ Uninstall SmartPhoto in Windows "Settings › Apps › Installed apps". Your pho
 
 ---
 
-[Privacy policy]({{ site.baseurl }}/privacy/en.html) · [Support]({{ site.baseurl }}/support/en.html) · [Source code (GPL-3.0)](https://github.com/{{ site.source_repo }})
+[Privacy policy]({{ site.baseurl }}/privacy/en.html) · [Support]({{ site.baseurl }}/support/en.html) · [Source code (GPL-3.0)](https://github.com/{{ site.source_repo }}) · [Code signing policy]({{ site.baseurl }}/code-signing.html)

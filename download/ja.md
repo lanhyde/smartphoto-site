@@ -38,4 +38,4 @@ Windows の「設定 › アプリ › インストールされているアプ�
 
 ---
 
-[プライバシーポリシー]({{ site.baseurl }}/privacy/ja.html) · [サポート]({{ site.baseurl }}/support/ja.html) · [ソースコード（GPL-3.0）](https://github.com/{{ site.source_repo }})
+[プライバシーポリシー]({{ site.baseurl }}/privacy/ja.html) · [サポート]({{ site.baseurl }}/support/ja.html) · [ソースコード（GPL-3.0）](https://github.com/{{ site.source_repo }}) · [コード署名ポリシー（Code signing policy）]({{ site.baseurl }}/code-signing.html)
