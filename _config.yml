@@ -6,8 +6,8 @@ theme: jekyll-theme-primer
 support_email: "lanhaide@proton.me"
 # 下载页（download/*.md）用的：发布新版本的 MSI 时改这几项（SmartPhoto 仓库 docs/design/release.md 第 3c 步）
 # version 留空时下载页显示「尚未发布」
-msi_version: ""
-msi_sha256: ""
-msi_size_mb: ""
+msi_version: "1.0.0.0"
+msi_sha256: "DB5B6373B33421EB605F1C77E8959D9219218CD7CC80295E7F82D66093FA03ED"
+msi_size_mb: "234"
 # 源代码仓库：下载链接（GitHub Releases）和「源代码」链接都用它
 source_repo: "lanhyde/smartphoto"
