@@ -11,3 +11,5 @@ msi_sha256: "DB5B6373B33421EB605F1C77E8959D9219218CD7CC80295E7F82D66093FA03ED"
 msi_size_mb: "234"
 # 源代码仓库：下载链接（GitHub Releases）和「源代码」链接都用它
 source_repo: "lanhyde/smartphoto"
+# 赞助页（首页、下载页的「支持开发」链接）
+sponsor_url: "https://github.com/sponsors/lanhyde"

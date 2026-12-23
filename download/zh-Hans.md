@@ -36,6 +36,9 @@ SHA-256：`{{ site.msi_sha256 }}`
 
 在 Windows「设置 › 应用 › 已安装的应用」中卸载 SmartPhoto。卸载不会删除照片，也不会删除图库数据（收藏、相簿、人物的名字等，保存在 `%LOCALAPPDATA%\SmartPhoto`），重新安装后仍可使用。如需彻底删除，请在卸载后手动删除这个文件夹。
 
+
+SmartPhoto 免费使用，没有广告。如果它对您有帮助，欢迎[在 GitHub Sponsors 上赞助开发]({{ site.sponsor_url }})。
+
 ---
 
 [隐私政策]({{ site.baseurl }}/privacy/zh-Hans.html) · [支持]({{ site.baseurl }}/support/zh-Hans.html) · [源代码（GPL-3.0）](https://github.com/{{ site.source_repo }}) · [代码签名政策（Code signing policy）]({{ site.baseurl }}/code-signing.html)

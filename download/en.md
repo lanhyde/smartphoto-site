@@ -36,6 +36,9 @@ The installer version doesn't update itself. In SmartPhoto, "Settings › About 
 
 Uninstall SmartPhoto in Windows "Settings › Apps › Installed apps". Your photos are never deleted, and neither is your library data (favorites, albums, people's names and so on, stored in `%LOCALAPPDATA%\SmartPhoto`), so it's still there if you reinstall. To remove it completely, delete that folder after uninstalling.
 
+
+SmartPhoto is free to use and has no ads. If you find it helpful, you can [sponsor its development on GitHub Sponsors]({{ site.sponsor_url }}).
+
 ---
 
 [Privacy policy]({{ site.baseurl }}/privacy/en.html) · [Support]({{ site.baseurl }}/support/en.html) · [Source code (GPL-3.0)](https://github.com/{{ site.source_repo }}) · [Code signing policy]({{ site.baseurl }}/code-signing.html)

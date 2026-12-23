@@ -36,6 +36,9 @@ SHA-256 の確認方法：PowerShell で `Get-FileHash SmartPhoto-*.msi` を実�
 
 Windows の「設定 › アプリ › インストールされているアプリ」から SmartPhoto をアンインストールします。写真は削除されず、ライブラリのデータ（お気に入り、アルバム、人物の名前など。`%LOCALAPPDATA%\SmartPhoto` に保存）も残るため、再インストールすればそのまま使えます。完全に削除したい場合は、アンインストール後にこのフォルダーを手動で削除してください。
 
+
+SmartPhoto は無料で、広告もありません。お役に立てていましたら、[GitHub Sponsors で開発を支援]({{ site.sponsor_url }})していただけると幸いです。
+
 ---
 
 [プライバシーポリシー]({{ site.baseurl }}/privacy/ja.html) · [サポート]({{ site.baseurl }}/support/ja.html) · [ソースコード（GPL-3.0）](https://github.com/{{ site.source_repo }}) · [コード署名ポリシー（Code signing policy）]({{ site.baseurl }}/code-signing.html)
