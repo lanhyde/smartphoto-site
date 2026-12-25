@@ -25,7 +25,7 @@ SmartPhoto is free and has no ads. · 免费使用，没有广告。 · 無料�
 
 ## Source code · 源代码 · ソースコード
 
-[github.com/{{ site.source_repo }}](https://github.com/{{ site.source_repo }}) (GPL-3.0) · [Code signing policy](code-signing.html)
+[github.com/{{ site.source_repo }}](https://github.com/{{ site.source_repo }}) (GPL-3.0)
 
 ## Support · 支持 · サポート
 

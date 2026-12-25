@@ -28,8 +28,6 @@ The installer isn't code-signed yet, so Windows may show this message the first 
 
 To check the SHA-256, run `Get-FileHash SmartPhoto-*.msi` in PowerShell; the result should match the value above.
 
-Code signing: SmartPhoto has applied for free code signing for open-source projects from [SignPath Foundation](https://signpath.org) (signing service by [SignPath.io](https://about.signpath.io)). Once approved, the installer will be signed. See the [code signing policy]({{ site.baseurl }}/code-signing.html).
-
 ### Updates
 
 The installer version doesn't update itself. In SmartPhoto, "Settings › About › Check for updates" opens this page; download the new installer and run it. Your library is kept.
@@ -43,4 +41,4 @@ SmartPhoto is free to use and has no ads. If you find it helpful, you can [spons
 
 ---
 
-[Privacy policy]({{ site.baseurl }}/privacy/en.html) · [Support]({{ site.baseurl }}/support/en.html) · [Source code (GPL-3.0)](https://github.com/{{ site.source_repo }}) · [Code signing policy]({{ site.baseurl }}/code-signing.html)
+[Privacy policy]({{ site.baseurl }}/privacy/en.html) · [Support]({{ site.baseurl }}/support/en.html) · [Source code (GPL-3.0)](https://github.com/{{ site.source_repo }})
